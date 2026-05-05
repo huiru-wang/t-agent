@@ -1,0 +1,21 @@
+{
+    "$schema": "https://langgra.ph/schema.json",
+    "python_version": "3.12",
+    "dependencies": [
+        "."
+    ],
+    "env": ".env",
+    "graphs": {
+        "langgchain_agent": "./00_base/01_langchain.py:create_simple_agent",
+        "langgraph_agent": "./00_base//02_langgraph.py:create_simple_agent",
+        "state_agent": "./00_base//04_agent_state.py:create_simple_agent",
+        "middleware_agent": "./00_base//05_middleware.py:create_simple_agent",
+        "tool_agent": "./00_base//06_tools.py:create_simple_agent",
+        "mcp_agent": "./00_base/07_mcp.py:create_simple_agent",
+        "sub_agent": "./00_base/08_subagent.py:create_simple_agent",
+        "skill_agent": "./00_base/09_skills.py:create_simple_agent",
+        "planning_agent": "./01_scene/01_planning.py:create_simple_agent",
+        "intent_agent": "./01_scene/02_intent_router.py:create_simple_agent",
+        "rag_agent": "./01_scene/04_rag.py:create_simple_agent"
+    }
+}

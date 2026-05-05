@@ -1,0 +1,20 @@
+[project]
+name = "t-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.3",
+    "langgraph-cli[inmem]>=0.4.24",
+    "langchain-tavily>=0.2.18",
+    "langchain-openai>=0.3.0",
+    "langgraph-api[all]>=0.8.1",
+    "langgraph-checkpoint-postgres>=3.0.5",
+    "psycopg[binary]>=3.3.3",
+    "langgraph-sdk>=0.3.13",
+    "langchain-mcp-adapters>=0.2.2",
+    "langchain-community>=0.4.1",
+    "dashscope>=1.25.17",
+    "langchain-anthropic>=1.4.3",
+]
